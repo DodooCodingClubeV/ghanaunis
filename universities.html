@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Universities – GhanaUnis</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">GhanaUnis</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="universities.html" aria-current="page">Universities</a>
+      <a href="programme.html">Programmes</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Universities</h1>
+
+    <!-- Filters. js/universities.js fills in the region list from the data. -->
+    <div class="filters">
+      <label>Region
+        <select id="region-filter">
+          <option value="">All regions</option>
+        </select>
+      </label>
+      <label>Type
+        <select id="type-filter">
+          <option value="">All types</option>
+          <option value="public">Public</option>
+          <option value="private">Private</option>
+          <option value="technical">Technical</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+    </div>
+
+    <!-- js/universities.js puts the count and the list in here. -->
+    <p id="status" class="status">Loading…</p>
+    <ul id="university-list" class="list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>Every figure shows its official source and the date it was checked.</p>
+  </footer>
+
+  <!-- Load the shared helpers first, then the code for this page. -->
+  <script src="js/csv.js"></script>
+  <script src="js/universities.js"></script>
+</body>
+</html>
