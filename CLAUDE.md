@@ -2,6 +2,8 @@
 
 Rules Claude Code follows in this repository. Read this file in full before every task.
 
+Read docs/brief.md and docs/data-schema.md before any change.
+
 ## What we are building
 
 GhanaUnis is a free guide that helps every SHS graduate in Ghana, and their parents, find the right university programme. Dodoo Coding Club alumni build it. Public launch is Tue 13 April 2027.
@@ -15,9 +17,15 @@ It answers two questions:
 
 ## Stack and commands
 
-> **TODO (Godfred):** fill in once the stack is agreed. Until then, ask before you add a framework or dependency.
+The stack is agreed:
+- **Plain HTML, CSS and JavaScript. No frameworks.** Ask before you add any dependency.
+- **Installable as a web app** (progressive web app).
+- **Fast on slow mobile data.**
+- **Data lives in `data/*.csv`.**
 
-- Language / framework: `TODO`
+> **TODO (Godfred):** fill in the commands below.
+
+- Install: `TODO`
 - Install: `TODO`
 - Run locally: `TODO`
 - Build: `TODO`
@@ -36,6 +44,8 @@ Fixed decisions:
 
 **Pages are generated from the data files. Never hard-code a university, programme, figure or fee in page code.** If data is missing, show it as missing; never fill it in.
 
+**Never edit data files unless the task says so.**
+
 ## How to work on a task
 
 1. Work on **one GitHub issue at a time**. Read its acceptance criteria first.
@@ -44,7 +54,7 @@ Fixed decisions:
 4. Work on **a branch, never directly on `main`**.
 5. Open **one pull request per issue**. The title says what changed, the description contains `Closes #<issue>`, and the reviewer is named.
 6. Before you say you are done, **run the build and the tests** and report the result. Do not claim something works without running it.
-7. In the PR description, list what you changed, why, and anything you were unsure about.
+7. **Explain every change in plain English in the pull request.** List what you changed, why, and anything you were unsure about.
 8. **Never merge.** A human reviewer merges after review.
 
 If the issue is unclear, too big (more than about three days of work) or conflicts with this file, stop and ask. Do not guess.
@@ -62,7 +72,7 @@ Bugs found later become new issues.
 ## Rules we never bend
 
 1. **Every figure has a source and a date.** Every requirement, cut-off, fee or other figure shown must carry its official source link and the date it was checked. No source, no figure. Never invent, estimate or "fill in" data.
-2. **Code calculates, never AI.** Aggregates and ranking scores are computed by code with tests. Never generate a score, average or ranking by hand or by model output.
+2. **Code calculates, never AI.** Aggregates, eligibility and ranking scores are computed by code with tests. Never generate a score, average, eligibility result or ranking by hand or by model output.
 3. **No personal student data.** Names, grades and test results never go into the code, the data files, tests, fixtures, logs or commits. Use clearly fake data in tests.
 4. **No secrets in the code.** No passwords, API keys or tokens in any committed file. Use environment variables and keep `.env` files out of git.
 5. **Money never touches the ranking.** Sponsored or paid content is always labelled and never changes a rank.
