@@ -23,6 +23,8 @@ The stack is agreed:
 - **Fast on slow mobile data.**
 - **Data lives in `data/*.csv`.**
 
+> **TODO (Godfred):** fill in the commands below.
+
 - Install: `TODO`
 - Run locally: `TODO`
 - Build: `TODO`
