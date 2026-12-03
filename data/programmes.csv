@@ -1,0 +1,4 @@
+programme_id,university_id,name,field,level,duration_years,core_requirements,elective_requirements,cut_off_aggregate,cut_off_year,fees_ghs,fees_note,source_url,checked_date
+ug-bsc-computer-science,ug,BSc Computer Science,Computing,degree,,,,,,,,https://www.ug.edu.gh,
+knust-bsc-computer-science,knust,BSc Computer Science,Computing,degree,,,,,,,,https://www.knust.edu.gh,
+ug-bsc-nursing,ug,BSc Nursing,Health,degree,,,,,,,,https://www.ug.edu.gh,
