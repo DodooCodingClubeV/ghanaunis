@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- This line makes the page fit phone screens. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GhanaUnis – find the right university programme</title>
+  <meta name="description" content="A free guide to university programmes in Ghana for SHS graduates and their parents.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">GhanaUnis</a>
+    <nav>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="universities.html">Universities</a>
+      <a href="programme.html">Programmes</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Find the right university programme</h1>
+    <p>A free guide for SHS graduates in Ghana and their parents.</p>
+
+    <!-- The search box. When you press Search, the browser opens
+         programme.html?q=your+words and that page shows matching programmes. -->
+    <form class="search" action="programme.html" method="get" role="search">
+      <label for="q">Search programmes or universities</label>
+      <div class="search-row">
+        <input id="q" name="q" type="search" placeholder="e.g. Computer Science, Nursing, KNUST" required>
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <!-- The two questions GhanaUnis answers (see docs/brief.md). -->
+    <section class="cards">
+      <a class="card" href="programme.html">
+        <h2>What can I get into?</h2>
+        <p>See entry requirements, cut-offs and fees for each programme.</p>
+      </a>
+      <div class="card card-soon">
+        <h2>What fits me?</h2>
+        <p>A 10-minute interest quiz. Coming later.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Every figure shows its official source and the date it was checked.</p>
+  </footer>
+</body>
+</html>
