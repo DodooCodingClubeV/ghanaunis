@@ -27,7 +27,7 @@ The stack is agreed:
 - Run locally: `python -m http.server 8000` in the repository folder, then open <http://localhost:8000>. Do not double-click the `.html` files: browsers block loading the CSV files that way.
 - Build: none. There is no build step; the files are served as they are.
 - Test: no automated tests yet. Until we add them, run the site locally and check every changed page at a phone width (about 360 px) and on desktop: pages load, data appears, empty cells show "Missing" and an empty `checked_date` shows "Not yet checked".
-- Staging site: not set up yet. Planned for Sprint 1 on GitHub Pages; add the address here once it is live.
+- Staging site: <https://dodoocodingclubev.github.io/ghanaunis/> (GitHub Pages, deployed from `main`, folder `/ (root)`). Every merge into `main` goes live there within a few minutes. It is public, so it must only ever show example data marked "Not yet checked" or checked data, and never student data.
 
 Fixed decisions:
 - **One mobile-first website that installs like an app** (progressive web app). One codebase for phones and computers, installable to the Android home screen. No native app for now.
