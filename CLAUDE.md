@@ -37,7 +37,9 @@ Fixed decisions:
 
 - `data/`: the data files every page is built from (e.g. `data/programmes.csv`). Debbie's team owns the content and Priscilla's team approves it.
 - `docs/`: master copies of the shared documents (brief, site map, `data-schema.md`, decisions log, ways of working).
-- `TODO`: site source, tests, ranking scripts.
+- Site source: the pages (`index.html`, `universities.html`, `programme.html`) are in the repository root, styling is in `css/` and the code is in `js/`. `js/csv.js` is shared by every page.
+- Tests: none yet (see Testing below). When we add them, they go in `tests/`.
+- Ranking scripts: Phase 2, not started. When we add them, they go in `scripts/`.
 
 **Pages are generated from the data files. Never hard-code a university, programme, figure or fee in page code.** If data is missing, show it as missing; never fill it in.
 
